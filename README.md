@@ -188,3 +188,5 @@ This creates clearly labeled **local demonstration accounts** (and 1 sample comp
 - **No Physical Signal Actuation:** Signal phase preemption operates in advisory/simulation mode (`hardwareControlEnabled = false`) and must not be wired directly to live municipal signal relays without certified controller hardware and regulatory approval.
 - **Offline Routing Fallback:** If the public OSRM server is unreachable, the backend computes corridor distance and travel time using junction waypoints and a fixed 36 km/h urban estimate without live traffic telemetry.
 - **Single-Instance Local Database:** Default SQLite mode is intended for single-server local/college demonstration; multi-instance cloud deployments should migrate to PostgreSQL/Supabase using `supabase/schema.sql`.
+#   S M A R T - R O U T E - 1  
+ 
